@@ -1,0 +1,22 @@
+# requirements.txt
+
+# --- Core ML Libraries ---
+torch==2.2.2
+transformers==4.35.2
+datasets==2.15.0
+evaluate==0.4.1
+
+# --- Evaluation Metrics ---
+sacrebleu
+unbabel-comet
+sentencepiece
+protobuf
+
+# --- Analysis & Utility ---
+openai
+pyyaml
+pandas
+seaborn
+matplotlib
+tqdm
+scikit-learn

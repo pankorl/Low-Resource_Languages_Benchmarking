@@ -1,0 +1,47 @@
+# config.yaml
+
+# Models to run
+models_to_run:
+  - "nllb"
+  - "m2m100"
+  - "mbart50"
+
+# Language pairs [source, target]
+language_pairs:
+  # English <-> Nynorsk
+  - ["english", "nynorsk"]
+  - ["nynorsk", "english"]
+  
+  # English <-> Bokmål
+  - ["english", "bokmål"]
+  - ["bokmål", "english"]
+
+  # English <-> Sami
+  - ["english", "sami"]
+  - ["sami", "english"]
+
+  # Bokmål <-> Nynorsk
+  - ["bokmål", "nynorsk"]
+  - ["nynorsk", "bokmål"]
+
+  # Bokmål <-> Sami
+  - ["bokmål", "sami"]
+  - ["sami", "bokmål"]
+
+  # English <-> German
+  - ["english", "german"]
+  - ["german", "english"]
+
+# Number of sentences from the FLORES dataset to score
+num_samples: 20
+
+# Benchmark Sentences
+benchmark_sentences:
+  english: "The sophisticated algorithm failed to distinguish between the two distinct dialects of the remote region."
+  nynorsk: "Den sofistikerte algoritmen klarte ikkje å skilje mellom dei to ulike dialektane i den avsidesliggjande regionen."
+  bokmål: "Den sofistikerte algoritmen klarte ikke å skille mellom de to ulike dialektene i den avsidesliggende regionen."
+  sami: "Dat ovddidan algoritma ii nagodan earuhit daid guovtti sierra suopmana dan doaresbeale guovllus."
+  german: "Der ausgeklügelte Algorithmus konnte nicht zwischen den beiden verschiedenen Dialekten der abgelegenen Region unterscheiden."
+
+# Output directory for graphs, tables, and text logs
+analysis_dir: "analysis_results"
